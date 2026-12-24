@@ -1,5 +1,7 @@
 HOW TO SETUP GLOBALSTAR SOFTWARE GAME LAUNCHER
 
+Before we start, instal the isoopener.exe file on this repository onto your pc to start
+
 1.Open the ISO Opener
 2.Click open ISO and select the Gstar file in this folder
 3.Click extract and click create new folder or yes
