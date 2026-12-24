@@ -1,0 +1,12 @@
+HOW TO SETUP GLOBALSTAR SOFTWARE GAME LAUNCHER
+
+1.Open the ISO Opener
+2.Click open ISO and select the Gstar file in this folder
+3.Click extract and click create new folder or yes
+4.Wait for it to download until it says finished extracting
+5.The folder will be opened and it will be called Gstar
+6.Put GStar.exe into your desktop by right clicking it and clicking Create shortcutor dragging it to the desktop
+7.Double click the GStar.exe app and you can play 100xp Games!
+///////////////////////////////////////////////
+Thank you for reading this!
+GoodBye!
